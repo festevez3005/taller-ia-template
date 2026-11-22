@@ -55,3 +55,7 @@ mi-herramienta/
 ## Créditos
 
 Versión simplificada e inspirada en [project-template](https://github.com/polmarza/project-template) de Pol Marzà, adaptada para el Taller de herramientas de IA para marketing digital de la Escuela Da Vinci. Sin tests automáticos, CI ni gestor de paquetes: lo justo para que alguien que no programa trabaje ordenado con un agente.
+
+## Licencia
+
+MIT © 2026 Flor Estévez. Podés usarla, adaptarla y compartirla libremente.
